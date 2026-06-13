@@ -58,8 +58,8 @@ I am currently tracking toward my **Cisco Certified Support Technician (CCST) in
 ## 📊 GitHub Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrRowey&show_icons=true&theme=visual_studio_code&count_private=true" alt="Josh's GitHub Stats" height="192px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrRowey&layout=compact&theme=visual_studio_code&langs_count=6" alt="Top Languages" height="192px" />
+  <img src="https://github-readme-stats.shion.dev/api?username=MrRowey&show_icons=true&theme=visual_studio_code&count_private=true" alt="Josh's GitHub Stats" height="192px" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=MrRowey&layout=compact&theme=visual_studio_code&langs_count=6" alt="Top Languages" height="192px" />
 </p>
 
 ---
