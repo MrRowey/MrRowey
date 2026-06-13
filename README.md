@@ -62,8 +62,6 @@ I am currently tracking toward my **Cisco Certified Support Technician (CCST) in
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrRowey&layout=compact&theme=visual_studio_code&langs_count=6" alt="Top Languages" height="192px" />
 </p>
 
-> *Note: If your GitHub username isn't exactly `Rowey`, change `username=Rowey` in the two URLs above to match your exact case-sensitive GitHub handle!*
-
 ---
 
 ## 🎯 Interests & Hobbies
