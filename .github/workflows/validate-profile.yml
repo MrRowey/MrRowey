@@ -1,0 +1,26 @@
+name: Validate profile
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --check scripts/update-profile.mjs
+      - run: |
+          python3 - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          for svg in root.glob('assets/**/*.svg'):
+              ET.parse(svg)
+          md = (root / 'README.md').read_text()
+          for path in re.findall(r'(?:src|srcset)="(assets/[^"]+)"', md):
+              assert (root / path).is_file(), path
+          for key in ['metrics','activity','release:family-rewards','release:MeetingBuddy','release:StoryBot']:
+              assert md.count(f'<!-- {key}:start -->') == md.count(f'<!-- {key}:end -->') == 1, key
+          print('SVG, local references and update markers validated')
+          PY
