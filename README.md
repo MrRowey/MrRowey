@@ -24,7 +24,7 @@ My personal projects focus on building useful tools for myself and my family.
 A self-hosted platform for family chores, rewards, avatars and achievements.
 
 <!-- release:family-rewards:start -->
-**Status:** In development
+**Status:** In development — no stable release published
 <!-- release:family-rewards:end -->
 
 <a href="https://github.com/MrRowey/MeetingBuddy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/meetingbuddy-dark.svg"><img src="assets/projects/meetingbuddy-light.svg" alt="MeetingBuddy — Windows meeting schedules and reminders" width="100%"></picture></a>
@@ -32,7 +32,7 @@ A self-hosted platform for family chores, rewards, avatars and achievements.
 A Windows desktop application for meeting schedules, reminders, calendar imports and optional Stream Deck integration.
 
 <!-- release:MeetingBuddy:start -->
-**Status:** Released: app-v26.11.1
+**Status:** Latest stable release: [app-v26.11.1](https://github.com/MrRowey/MeetingBuddy/releases/tag/app-v26.11.1)
 <!-- release:MeetingBuddy:end -->
 
 <a href="https://github.com/MrRowey/StoryBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/storybot-dark.svg"><img src="assets/projects/storybot-light.svg" alt="StoryBot — Personalised AI storytelling for children" width="100%"></picture></a>
@@ -40,7 +40,7 @@ A Windows desktop application for meeting schedules, reminders, calendar imports
 A child-friendly, self-hosted story creator with AI integration; narration and Creative-Tonie upload are development goals.
 
 <!-- release:StoryBot:start -->
-**Status:** Early development
+**Status:** Early development — no stable release published
 <!-- release:StoryBot:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/astracore-dark.svg"><img src="assets/headers/astracore-light.svg" alt="AstraCore" width="100%"></picture>
@@ -134,7 +134,11 @@ As the community evolved and my personal and professional priorities changed, I 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/github-activity-dark.svg"><img src="assets/headers/github-activity-light.svg" alt="GitHub activity" width="100%"></picture>
 
 <!-- metrics:start -->
-Public contribution and repository statistics will appear here after the first successful profile update.
+| Public repositories | Stars across public repositories |
+| ---: | ---: |
+| 8 | 0 |
+
+**Public contributions (past year):** 972
 <!-- metrics:end -->
 
 <p align="center"><img alt="GitHub language statistics" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MrRowey&amp;layout=compact&amp;theme=transparent"></p>
@@ -143,7 +147,11 @@ Public contribution and repository statistics will appear here after the first s
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
-Recent public activity will appear after the first successful profile update.
+- 2026-12-06 · Push · [MrRowey/MrRowey](https://github.com/MrRowey/MrRowey)
+- 2026-12-04 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 <!-- activity:end -->
 
 </details>
