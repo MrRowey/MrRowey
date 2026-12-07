@@ -147,10 +147,10 @@ As the community evolved and my personal and professional priorities changed, I 
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
+- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 - 2026-12-06 · Push · [MrRowey/MrRowey](https://github.com/MrRowey/MrRowey)
 - 2026-12-04 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
-- 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
-- 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 - 2026-12-04 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 <!-- activity:end -->
 
