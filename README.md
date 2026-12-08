@@ -138,7 +138,7 @@ As the community evolved and my personal and professional priorities changed, I 
 | ---: | ---: |
 | 8 | 0 |
 
-**Public contributions (past year):** 985
+**Public contributions (past year):** 987
 <!-- metrics:end -->
 
 <p align="center"><img alt="GitHub language statistics" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MrRowey&amp;layout=compact&amp;theme=transparent"></p>
@@ -147,10 +147,10 @@ As the community evolved and my personal and professional priorities changed, I 
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
-- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
-- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
-- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
-- 2026-12-07 · Issues · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-08 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-07 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-07 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
+- 2026-12-08 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 - 2026-12-07 · Push · [MrRowey/family-rewards](https://github.com/MrRowey/family-rewards)
 <!-- activity:end -->
 
