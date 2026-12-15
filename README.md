@@ -136,9 +136,9 @@ As the community evolved and my personal and professional priorities changed, I 
 <!-- metrics:start -->
 | Public repositories | Stars across public repositories |
 | ---: | ---: |
-| 8 | 0 |
+| 9 | 0 |
 
-**Public contributions (past year):** 1110
+**Public contributions (past year):** 1115
 <!-- metrics:end -->
 
 <p align="center"><img alt="GitHub language statistics" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MrRowey&amp;layout=compact&amp;theme=transparent"></p>
@@ -147,11 +147,11 @@ As the community evolved and my personal and professional priorities changed, I 
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
-- 2026-12-14 · Pull Request · [MrRowey/FAF-Game-ChangeLog](https://github.com/MrRowey/FAF-Game-ChangeLog)
-- 2026-12-14 · Pull Request · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
-- 2026-12-11 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
-- 2026-12-11 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
-- 2026-12-11 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
+- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
+- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
+- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
+- 2026-12-14 · Push · [MrRowey/FAF-Game-ChangeLog](https://github.com/MrRowey/FAF-Game-ChangeLog)
+- 2026-12-14 · Push · [MrRowey/MeetingBuddy](https://github.com/MrRowey/MeetingBuddy)
 <!-- activity:end -->
 
 </details>
