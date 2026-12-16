@@ -147,11 +147,11 @@ As the community evolved and my personal and professional priorities changed, I 
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
-- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
-- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
-- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
 - 2026-12-14 · Push · [MrRowey/FAF-Game-ChangeLog](https://github.com/MrRowey/FAF-Game-ChangeLog)
+- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
+- 2026-12-14 · Push · [MrRowey/Little-Heroes-Village](https://github.com/MrRowey/Little-Heroes-Village)
 - 2026-12-14 · Push · [MrRowey/MeetingBuddy](https://github.com/MrRowey/MeetingBuddy)
+- 2026-12-14 · Create · [MrRowey/FAF-Game-ChangeLog](https://github.com/MrRowey/FAF-Game-ChangeLog)
 <!-- activity:end -->
 
 </details>
