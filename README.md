@@ -147,11 +147,11 @@ As the community evolved and my personal and professional priorities changed, I 
 <summary><strong>Recent public activity</strong></summary>
 
 <!-- activity:start -->
+- 2026-12-23 · Push · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
 - 2026-12-23 · Pull Request · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
 - 2026-12-23 · Pull Request · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
 - 2026-12-23 · Pull Request · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
 - 2026-12-23 · Pull Request · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
-- 2026-12-15 · Push · [MrRowey/MrRowey.github.io](https://github.com/MrRowey/MrRowey.github.io)
 <!-- activity:end -->
 
 </details>
