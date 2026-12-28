@@ -138,7 +138,7 @@ As the community evolved and my personal and professional priorities changed, I 
 | ---: | ---: |
 | 9 | 0 |
 
-**Public contributions (past year):** 905
+**Public contributions (past year):** 904
 <!-- metrics:end -->
 
 <p align="center"><img alt="GitHub language statistics" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MrRowey&amp;layout=compact&amp;theme=transparent"></p>
